@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">FindBeerActivity</string>
+
+    <string name="find_beer">Find Beer</string>
+
+    <string-array name="beer_colors">
+        <item>Light</item>
+        <item>Amber</item>
+        <item>Brown</item>
+        <item>Dark</item>
+    </string-array>
+
+
+    <string name="find_stations">Buscar Estaciones</string>
+
+    <string-array name="zones">
+        <item>Caribe</item>
+        <item>Andina</item>
+        <item>Pacífica</item>
+        <item>Orinoquía</item>
+        <item>Amazonía</item>
+    </string-array>
+
+
+</resources>
