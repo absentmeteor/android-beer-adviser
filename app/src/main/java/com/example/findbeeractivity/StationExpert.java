@@ -18,7 +18,7 @@ public class StationExpert {
             stations.add("Primax Medellín");
         }
         else{
-            stations.add("Estación Regional");
+            stations.add("Estación Regional ");
         }
 
         return stations;
